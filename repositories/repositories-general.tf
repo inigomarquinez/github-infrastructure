@@ -15,6 +15,23 @@ module "repository_advent-of-code" {
   }
 }
 
+module "repository_agent-skills" {
+  source = "./templates"
+
+  github_repository = {
+    name               = "agent-skills"
+    description        = "🧩 Portable Agent Skills to give AI coding agents reusable, version-controlled capabilities."
+    gitignore_template = null
+    topics = [
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "automation",
+      "skills"
+    ]
+  }
+}
+
 module "repository_base-configs" {
   source = "./templates"
 
